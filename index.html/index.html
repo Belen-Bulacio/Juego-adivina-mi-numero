@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Mi juego</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+</head>
+<body style="text-align: center; background-color: crimson; color: aliceblue; font-family:Verdana, Geneva, Tahoma, sans-serif;">
+  <div>
+
+    <h1>Bienvenido a mi juego</h1>
+    <h3>Adivina mi número</h3>
+    <span>
+        <input id="numero"  type="number" min="1" max="100" placeholder="00000" style="margin-right: 20px;">
+        <button id="boton" type="button" class="btn btn-primary">Comprobar</button>
+        <button id="reiniciar" type="button" onclick="location.reload()" class="btn btn-primary">Reiniciar</button>
+    </span>
+    <p id="mensaje" style="margin-top: 12px; min-height: 1.2em;"></p>
+    <p>Intentos: <span id="Intentos">0</span></p>
+
+    
+
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="juego.js"></script>
+</body>
+
+</html>
